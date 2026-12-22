@@ -14,9 +14,9 @@
         "Windows and door cleaning"
       ],
       "pricing": {
-        "1_car": 349,
-        "2_car": 449,
-        "3_car": 549
+        "1_car": 449,
+        "2_car": 549,
+        "3_car": 699
       },
       "featured": false
     },
@@ -30,9 +30,9 @@
         "Labeling each section"
       ],
       "pricing": {
-        "1_car": 425,
-        "2_car": 525,
-        "3_car": 625
+        "1_car": 525,
+        "2_car": 625,
+        "3_car": 749
       },
       "featured": true
     },
@@ -47,9 +47,9 @@
         "Donation drop-off service"
       ],
       "pricing": {
-        "1_car": 499,
-        "2_car": 599,
-        "3_car": 699
+        "1_car": 599,
+        "2_car": 699,
+        "3_car": 799
       },
       "featured": false
     }
